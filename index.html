@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+  // Always open the page at the top, even if the URL still has a #section
+  // hash left over from a previous click (e.g. from "Order Now" or a nav link).
+  if('scrollRestoration' in history){ history.scrollRestoration = 'manual'; }
+  window.scrollTo(0, 0);
+  window.addEventListener('load', function(){
+    window.scrollTo(0, 0);
+    if(window.location.hash){
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  });
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nerves &amp; The Nervous System | Alkaline Plant-Based Nerve Support</title>
+<meta name="description" content="A 100% alkaline plant-based formula feeding nerve cells magnesium, potassium and sodium. Works alongside your doctor's care, not a replacement for it.">
+
+<!-- ============================================================
+     CONVERSION TRACKING: placeholders only. Replace the IDs
+     below with your real Facebook Pixel ID and GA4 Measurement ID.
+     Nothing fires until you do.
+============================================================= -->
+<!--
+<script>
+  !function(f,b,e,v,n,t,s){...} // Facebook Pixel base code
+  fbq('init', 'YOUR_PIXEL_ID');
+  fbq('track', 'PageView');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YOUR_ID"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YOUR_ID');
+</script>
+-->
+
+<style>
+  :root{
+    --ink:#171b1f;
+    --ink-soft:#65697a;
+    --ink-faint:#8b8f9c;
+    --cream:#faf7f2;
+    --tan:#efe8db;
+    --tan-line:#e4dbc9;
+    --line:#e6e2da;
+    --accent:#3c6e52;
+    --accent-soft:#e8f0ea;
+    --white:#ffffff;
+    --danger:#9a3324;
+    --radius:16px;
+    --radius-sm:10px;
+    --shadow:0 1px 2px rgba(23,27,31,.04), 0 8px 24px rgba(23,27,31,.06);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;}
+  svg.icon{width:20px;height:20px;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+  section{padding:76px 0;}
+  h1,h2,h3,h4{line-height:1.15;margin:0 0 .5em;font-weight:700;letter-spacing:-.01em;}
+  h2{font-size:clamp(26px,3.6vw,34px);}
+  h3{font-size:19px;}
+  p{margin:0 0 1em;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:7px;color:var(--ink-soft);font-weight:600;
+    letter-spacing:.08em;text-transform:uppercase;font-size:12px;margin-bottom:14px;
+  }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);}
+  .center{text-align:center;}
+  .lede{font-size:17px;color:var(--ink-soft);max-width:680px;margin:0 auto 40px;}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 26px;border-radius:var(--radius-sm);font-weight:600;font-size:15.5px;
+    text-decoration:none;cursor:pointer;border:1px solid transparent;
+    transition:transform .12s ease, opacity .12s ease;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 4px 14px rgba(60,110,82,.28);}
+  .btn-primary:hover{opacity:.88;}
+  .btn-secondary{background:transparent;color:var(--ink);border-color:var(--line);}
+  .btn-secondary:hover{background:var(--cream);}
+  .btn-block{width:100%;}
+
+  /* ---------- ICON CIRCLE ---------- */
+  .icon-circle{
+    width:46px;height:46px;border-radius:50%;background:var(--tan);color:var(--ink);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .icon-circle.accent{background:var(--accent-soft);color:var(--accent);}
+
+  /* ---------- HEADER ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+  }
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;gap:12px;}
+  .logo{font-weight:800;font-size:18px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;min-width:0;flex-shrink:1;}
+  .logo-img{height:34px;width:auto;max-width:100%;display:block;}
+  header.site .btn{flex-shrink:0;}
+  .logo .mark{width:26px;height:26px;background:var(--ink);border-radius:7px;display:flex;align-items:center;justify-content:center;}
+  .logo .mark svg{width:15px;height:15px;stroke:#fff;}
+  nav.main-links{display:flex;gap:28px;font-size:14px;font-weight:800;color:var(--ink);text-transform:uppercase;letter-spacing:.02em;}
+  nav.main-links a{text-decoration:none;}
+  nav.main-links a:hover{color:var(--accent);}
+  header.site .btn{padding:10px 20px;font-size:14px;}
+  @media (max-width:820px){ nav.main-links{display:none;} }
+
+  /* ---------- HERO ---------- */
+  .hero{background:var(--cream);padding:40px 0 0;} /* was 0 to sit flush under the banner image; bumped back up while the banner's off */
+  .hero-banner{
+    aspect-ratio:16/6;background:var(--tan);border:1.5px dashed var(--tan-line);border-radius:20px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+    text-align:center;color:var(--ink-faint);margin-bottom:16px;overflow:hidden;
+  }
+  .hero-banner:has(img){aspect-ratio:auto;border-style:solid;padding:0;}
+  .hero-banner svg{width:36px;height:36px;}
+  .hero-banner p{font-weight:700;color:var(--ink-soft);margin:0;font-size:14.5px;}
+  .hero-banner span{font-size:12.5px;max-width:320px;}
+  .hero-banner img{display:block;width:100%;height:auto;}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start;padding-bottom:40px;}
+  .hero h1{font-size:clamp(30px,4.2vw,46px);}
+  .hero h1 .accent-text{color:var(--accent);}
+  .hero .attribution{font-size:14px;color:var(--ink-faint);margin:-6px 0 22px;}
+  .hero .attribution strong{color:var(--ink-soft);}
+  .hero-sub{font-size:17px;color:var(--ink-soft);margin-bottom:28px;max-width:480px;}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px;}
+  .fine-note{font-size:12.5px;color:var(--ink-faint);}
+
+  .trio-row{display:flex;gap:28px;margin-top:32px;flex-wrap:wrap;}
+  .trio-item{display:flex;align-items:center;gap:10px;}
+  .trio-item .icon-circle{width:38px;height:38px;}
+  .trio-item svg{width:17px;height:17px;}
+  .trio-item span{font-size:13.5px;font-weight:600;color:var(--ink-soft);}
+
+  .hero-visual{position:relative;}
+  .product-photo{
+    aspect-ratio:4/5;background:var(--tan);border:1.5px dashed var(--tan-line);border-radius:20px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+    text-align:center;padding:30px;color:var(--ink-faint);overflow:hidden;
+  }
+  .product-photo:has(img){aspect-ratio:auto;border-style:solid;padding:0;background:#fff;}
+  .product-photo svg{width:40px;height:40px;color:var(--ink-faint);}
+  .product-photo p{font-weight:700;color:var(--ink-soft);margin:0;font-size:14.5px;}
+  .product-photo span{font-size:12.5px;max-width:230px;}
+  .product-photo img{display:block;width:100%;height:auto;}
+  .video-strip{
+    margin-top:16px;background:var(--white);border:1px solid var(--line);border-radius:12px;
+    padding:14px 16px;display:flex;align-items:center;gap:12px;cursor:pointer;
+  }
+  .video-strip .play-dot{
+    width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .video-strip .play-dot svg{width:13px;height:13px;}
+  .video-strip .vb-text b{display:block;font-size:13.5px;font-weight:700;color:var(--ink);}
+  .video-strip .vb-text span{font-size:11.5px;color:var(--ink-faint);}
+
+  .trust-row{border-top:1px solid var(--tan-line);padding:26px 0;display:flex;justify-content:center;
+    gap:44px;flex-wrap:wrap;}
+  .trust-row .t-item{display:flex;align-items:center;gap:9px;font-size:13.5px;font-weight:600;color:var(--ink-soft);}
+  .trust-row svg{width:17px;height:17px;color:var(--accent);}
+
+  /* ---------- PROBLEM / MECHANISM ---------- */
+  .problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:20px;}
+  .diagram-panel{
+    background:var(--tan);border-radius:var(--radius);padding:28px;border:1px solid var(--tan-line);
+  }
+  .diagram-panel svg,.diagram-panel img{width:100%;height:auto;display:block;}
+  .diagram-caption{display:flex;justify-content:space-between;font-size:12.5px;font-weight:600;color:var(--ink-soft);margin-top:14px;padding:0 6px;}
+  .mech-list{display:flex;flex-direction:column;gap:22px;}
+  .mech-row{display:flex;gap:16px;align-items:flex-start;}
+  .mech-row .icon-circle{margin-top:2px;}
+  .mech-row h3{margin-bottom:4px;}
+  .mech-row p{color:var(--ink-soft);font-size:15px;margin:0;}
+  .callout{
+    background:var(--white);border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:10px;padding:18px 20px;margin-top:8px;font-size:14.5px;color:var(--ink-soft);
+  }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px;}
+  .testi-card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;display:flex;flex-direction:column;
+  }
+  .testi-head{display:flex;align-items:center;gap:12px;margin-bottom:16px;}
+  .avatar{
+    width:44px;height:44px;border-radius:50%;background:var(--tan);color:var(--ink);
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14.5px;flex-shrink:0;
+  }
+  .testi-name{font-weight:700;font-size:15px;}
+  .testi-source{font-size:12px;color:var(--ink-faint);}
+  .stat-box{
+    font-size:13px;font-weight:600;color:var(--accent);border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:16px;line-height:1.5;
+  }
+  .testi-quote{font-size:14.5px;color:var(--ink);flex-grow:1;margin-bottom:14px;}
+  .verified-tag{
+    display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;color:var(--ink-faint);
+    margin-top:auto;
+  }
+  .verified-tag svg{width:12px;height:12px;color:var(--accent);}
+  .testi-card.placeholder{
+    align-items:center;justify-content:center;text-align:center;color:var(--ink-faint);
+    border-style:dashed;font-size:14px;
+  }
+
+  /* ---------- STORY CAROUSEL ---------- */
+  .carousel{position:relative;margin-top:36px;max-width:640px;margin-left:auto;margin-right:auto;}
+  .carousel-viewport{overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);}
+  .carousel-track{display:flex;transition:transform .4s ease;}
+  .carousel-slide{
+    min-width:100%;aspect-ratio:3/4;background:#fff;border-left:1px solid var(--tan-line);
+    display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;
+    color:var(--ink-faint);text-align:center;overflow:hidden;
+  }
+  .carousel-slide:first-child{border-left:none;}
+  .carousel-slide:not(:has(img)){padding:20px;}
+  .carousel-slide svg{width:34px;height:34px;}
+  .carousel-slide img{width:100%;height:100%;object-fit:contain;}
+  .carousel-slide p{font-weight:700;color:var(--ink-soft);margin:0;font-size:14px;}
+  .carousel-slide span{font-size:12px;}
+  .carousel-btn{
+    position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;
+    background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+    cursor:pointer;box-shadow:var(--shadow);font-size:18px;color:var(--ink);
+  }
+  .carousel-btn.prev{left:-18px;}
+  .carousel-btn.next{right:-18px;}
+  .carousel-dots{display:flex;justify-content:center;gap:8px;margin-top:16px;}
+  .carousel-dot{width:8px;height:8px;border-radius:50%;background:var(--tan-line);cursor:pointer;border:none;padding:0;}
+  .carousel-dot.active{background:var(--ink);}
+  @media (max-width:560px){
+    .carousel-btn.prev{left:4px;}
+    .carousel-btn.next{right:4px;}
+  }
+
+  /* ---------- DATA TABLE ---------- */
+  .data-section{background:var(--cream);padding-top:32px;}
+  .data-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;margin-top:30px;}
+  .flat-video{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;
+  }
+  .flat-video .play-dot{
+    width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .flat-video .play-dot svg{width:18px;height:18px;}
+  .flat-video b{font-size:14.5px;}
+  .flat-video span{font-size:12px;color:var(--ink-faint);}
+  .video-embed{
+    background:#000;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;aspect-ratio:9/16;max-width:340px;margin:0 auto;
+  }
+  .video-embed video{width:100%;height:100%;object-fit:cover;display:block;}
+  .video-caption{margin-top:10px;font-size:13px;color:var(--ink-faint);text-align:center;}
+
+  .table-scroll{
+    max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;
+    border-radius:var(--radius);border:1px solid var(--line);
+  }
+  table.progress{
+    width:100%;min-width:560px;border-collapse:collapse;background:var(--white);
+    font-size:14px;
+  }
+  table.progress th{
+    background:var(--tan);color:var(--ink);text-align:left;padding:12px 14px;font-size:12px;
+    text-transform:uppercase;letter-spacing:.04em;font-weight:700;
+  }
+  table.progress td{padding:13px 14px;border-bottom:1px solid var(--line);}
+  table.progress tr:last-child td{border-bottom:none;}
+  .status-pill{
+    display:inline-block;background:var(--accent-soft);color:var(--accent);font-weight:700;
+    font-size:12px;padding:3px 10px;border-radius:999px;
+  }
+  .progress-cards{display:none;}
+  .progress-card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px;margin-bottom:12px;
+  }
+  .progress-card:last-child{margin-bottom:0;}
+  .pc-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;
+    padding-bottom:10px;border-bottom:1px solid var(--line);font-size:15px;}
+  .pc-row{display:flex;flex-direction:column;gap:2px;font-size:13.5px;margin-bottom:8px;}
+  .pc-row:last-child{margin-bottom:0;}
+  .pc-row span{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-faint);}
+  .table-note{font-size:12.5px;color:var(--ink-faint);margin-top:12px;}
+
+  /* ---------- INGREDIENTS ---------- */
+  .ingredients-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px;}
+  .ing-card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;cursor:pointer;
+  }
+  .ing-card summary{list-style:none;display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;}
+  .ing-card summary::-webkit-details-marker{display:none;}
+  .ing-body{margin-top:14px;font-size:14px;color:var(--ink-soft);}
+  .ing-body .label{font-weight:700;color:var(--ink);display:block;margin-top:8px;}
+  .flow-strip{
+    margin-top:40px;background:var(--tan);border:1px solid var(--tan-line);border-radius:var(--radius);
+    padding:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;
+    font-weight:600;text-align:center;font-size:14px;color:var(--ink);
+  }
+  .flow-strip .arrow{color:var(--ink-faint);}
+
+  /* ---------- COMMUNITY QUOTE ---------- */
+  .community{background:var(--cream);}
+  .community-card{
+    max-width:700px;margin:36px auto 0;background:var(--white);border-radius:var(--radius);
+    padding:40px;text-align:center;border:1px solid var(--line);
+  }
+  .community-card .avatar{width:56px;height:56px;font-size:18px;margin:0 auto 18px;}
+  .community-card .big-quote{font-size:18px;font-weight:600;margin-bottom:12px;}
+  .community-card .sub-quote{color:var(--ink-soft);font-size:14.5px;}
+  .community-card .name{margin-top:16px;font-weight:700;font-size:14.5px;}
+
+  /* ---------- GUARANTEE ---------- */
+  .guarantee{background:var(--ink);color:#fff;}
+  .guarantee h2{color:#fff;}
+  .guarantee .lede{color:#b7bcc8;}
+  .g-parts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px;}
+  .g-part{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:24px;}
+  .g-part .num{
+    width:30px;height:30px;border-radius:50%;background:#fff;color:var(--ink);font-weight:800;font-size:13.5px;
+    display:flex;align-items:center;justify-content:center;margin-bottom:14px;
+  }
+  .g-part h3{color:#fff;margin-bottom:8px;}
+  .g-part p{color:#b7bcc8;font-size:14px;margin:0;}
+  .bonus-stack{
+    margin-top:28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+    border-radius:var(--radius);padding:26px 28px;
+  }
+  .bonus-stack h3{color:#fff;margin-bottom:16px;font-size:15px;text-transform:uppercase;letter-spacing:.05em;}
+  .bonus-stack ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .bonus-stack li{font-size:14.5px;color:#e4e6ea;display:flex;gap:8px;align-items:flex-start;}
+  .bonus-stack li svg{width:15px;height:15px;color:#7fd3a6;flex-shrink:0;margin-top:2px;}
+
+  /* ---------- FAQ ---------- */
+  .faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden;}
+  .faq-item summary{
+    list-style:none;padding:18px 20px;cursor:pointer;font-weight:600;font-size:15.5px;
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";font-size:20px;color:var(--ink-faint);font-weight:400;flex-shrink:0;}
+  .faq-item[open] summary::after{content:"\2212";}
+  .faq-item .faq-body{padding:0 20px 20px;color:var(--ink-soft);font-size:14.5px;}
+  .faq-wrap{max-width:760px;margin:36px auto 0;}
+
+  /* ---------- OFFER ---------- */
+  .offer{background:var(--cream);}
+  .offer-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start;margin-top:20px;}
+  .price-tag{font-size:34px;font-weight:800;color:var(--ink);margin:6px 0 4px;}
+  .price-note{color:var(--ink-faint);font-size:13.5px;margin-bottom:20px;}
+  .scarcity{
+    display:inline-block;background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:13px;
+    padding:6px 12px;border-radius:999px;margin-bottom:18px;
+  }
+  .offer ul.checklist{list-style:none;margin:0 0 24px;padding:0;}
+  .offer ul.checklist li{padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px;display:flex;gap:9px;align-items:flex-start;}
+  .offer ul.checklist li:last-child{border-bottom:none;}
+  .offer ul.checklist li svg{width:15px;height:15px;color:var(--accent);flex-shrink:0;margin-top:3px;}
+  .order-card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px;text-align:center;
+  }
+  .order-card .btn{margin-bottom:12px;}
+  .trust-badges{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px;}
+  .trust-badge{font-size:11.5px;font-weight:600;color:var(--ink-soft);background:var(--cream);padding:6px 12px;border-radius:999px;}
+  .form-fields{margin:18px 0;text-align:left;}
+  .form-fields label{display:block;font-size:12.5px;font-weight:600;margin-bottom:5px;color:var(--ink-soft);}
+  .form-fields input,.form-fields select{
+    width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;
+    margin-bottom:12px;font-size:14.5px;font-family:inherit;background:var(--white);
+  }
+  .stage-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;}
+  .stage-pill{
+    padding:12px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--white);
+    color:var(--ink);font-size:13.5px;font-weight:600;font-family:inherit;cursor:pointer;
+    transition:border-color .15s ease, background .15s ease, color .15s ease;
+  }
+  .stage-pill:hover{border-color:var(--accent);}
+  .stage-pill.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .stage-feedback{
+    background:var(--accent-soft);color:var(--accent);border-radius:8px;padding:10px 12px;
+    font-size:13px;font-weight:600;text-align:left;margin:0 0 14px;
+  }
+
+  /* ---------- SOCIAL PROOF STRIP ---------- */
+  .proof-strip{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .proof-strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:48px;padding:24px 20px;text-align:center;}
+  .proof-stat b{display:block;font-size:22px;color:var(--ink);}
+  .proof-stat span{font-size:12.5px;color:var(--ink-faint);}
+
+  /* toast notifications */
+  #toast{
+    position:fixed;left:18px;bottom:18px;z-index:80;background:#fff;border:1px solid var(--line);
+    border-radius:12px;box-shadow:var(--shadow);padding:12px 16px;display:flex;align-items:center;gap:10px;
+    max-width:300px;transform:translateY(140%);opacity:0;transition:transform .4s ease, opacity .4s ease;
+    font-size:13px;
+  }
+  #toast.show{transform:translateY(0);opacity:1;}
+  #toast .t-avatar{width:32px;height:32px;border-radius:50%;background:var(--tan);color:var(--ink);
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;flex-shrink:0;}
+  #toast .t-close{margin-left:auto;cursor:pointer;color:var(--ink-faint);font-size:16px;}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink);color:#c7ced9;padding:44px 0 30px;font-size:12.5px;}
+  footer .disclaimer{max-width:900px;margin:0 auto 20px;line-height:1.7;color:#9aa4b2;}
+  footer .foot-bottom{text-align:center;color:#7a8494;padding-top:16px;border-top:1px solid #2c3644;}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:920px){
+    .hero-grid,.problem-grid,.data-grid,.offer-grid{grid-template-columns:1fr;}
+    .testi-grid{grid-template-columns:1fr;}
+    .ingredients-grid{grid-template-columns:1fr 1fr;}
+    .g-parts{grid-template-columns:1fr;}
+    .bonus-stack ul{grid-template-columns:1fr;}
+  }
+  @media (max-width:560px){
+    .ingredients-grid{grid-template-columns:1fr;}
+    section{padding:52px 0;}
+    header.site .wrap{padding:14px 16px;}
+    .logo-img{height:26px;}
+    header.site .btn{padding:9px 14px;font-size:13px;}
+    .trio-row{gap:18px;}
+    .table-scroll{display:none;}
+    .progress-cards{display:block;}
+    .video-embed{max-width:220px;}
+  }
+
+  a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{
+    outline:2px solid var(--ink);outline-offset:2px;
+  }
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+</style>
+</head>
+<body>
+
+<!-- reusable icon defs referenced via <use> keep markup light -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="ic-leaf" viewBox="0 0 24 24"><path d="M5 21c7-1 13-6 14-15-9 1-14 6-15 14 0 .5 0 1 1 1Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 17c2-3 5-6 9-8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="ic-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 5-3.2 8.5-7 9-3.8-.5-7-4-7-9V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 12.5l1.8 1.8L15 10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 20c.8-3.4 3.3-5.5 6.5-5.5S15 16.6 15.8 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="17" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.8 14.6c2.4.4 4 2.1 4.6 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="ic-droplet" viewBox="0 0 24 24"><path d="M12 3c4 5 6.5 8.3 6.5 11.3A6.5 6.5 0 1 1 5.5 14.3C5.5 11.3 8 8 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-message" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.8A8 8 0 1 1 21 12Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5.5 9.5A1.5 1.5 0 0 0 5.8 21h12.4a1.5 1.5 0 0 0 1.3-2.5L14 9V3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 15h9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7Z" fill="currentColor"/></symbol>
+    <symbol id="ic-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M21 16l-5.5-5.5L9 17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-mark" viewBox="0 0 24 24"><path d="M4 20 12 4l8 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="site">
+  <div class="wrap">
+    <div class="logo"><img src="https://cdn.shopify.com/s/files/1/0779/9986/6013/files/CW_LOGO_NEW_PNG.png?v=1787823303" alt="Nerves & The Nervous System" class="logo-img"></div>
+    <nav class="main-links">
+      <a href="#mechanism">How It Works</a>
+      <a href="#guarantee">Guarantee</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="https://cw-botanics.com/products/nerves-the-nervous-system-herbal-capsules-repairs-the-nervous-system-copy?_pos=2&_psq=NERVES&_psid=db6bfe3dd&_ss=e" class="btn btn-primary"><span class="long">Order </span>Now</a>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <!-- Hero banner image, removed to see the page without it. Restore by uncommenting:
+  <div class="wrap">
+    <div class="hero-banner">
+      <img src="https://cdn.shopify.com/s/files/1/0779/9986/6013/files/Gemini_Generated_Image_shou80shou80shou.jpg?v=1787986465" alt="Kidney Remedy" loading="lazy">
+    </div>
+  </div>
+  -->
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Nerves &amp; The Nervous System</div>
+      <h1>Tingling in your <span class="accent-text">hands and feet?</span> It's the buildup, not the nerve.</h1>
+      <p class="hero-sub">Your nerves are wiring. A signal travels from your brain down the line to your hand, your foot, your face &mdash; and waste and acid buildup around that wiring is what slows the signal down. A 100% alkaline plant-based formula built to help clear that buildup and feed nerve cells the minerals they rely on.</p>
+      <div class="hero-ctas">
+        <a href="https://cw-botanics.com/products/nerves-the-nervous-system-herbal-capsules-repairs-the-nervous-system-copy?_pos=2&_psq=NERVES&_psid=db6bfe3dd&_ss=e" class="btn btn-primary">See How It Works</a>
+        <a href="#guarantee" class="btn btn-secondary">60-Day Guarantee</a>
+      </div>
+      <p class="fine-note">Individual results vary. Keep working with your doctor on any nerve condition.</p>
+
+      <div class="trio-row">
+        <div class="trio-item"><span class="icon-circle accent"><svg><use href="#ic-leaf"/></svg></span><span>Alkaline Plant-Based</span></div>
+        <div class="trio-item"><span class="icon-circle accent"><svg><use href="#ic-users"/></svg></span><span>Magnesium, Potassium &amp; Sodium</span></div>
+        <div class="trio-item"><span class="icon-circle accent"><svg><use href="#ic-shield"/></svg></span><span>60-Day Guarantee</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="video-embed" style="aspect-ratio:9/16;max-width:380px;margin:0 auto;">
+        <video controls preload="metadata" playsinline>
+          <source src="assets/nerves-video.mp4#t=0.1" type="video/mp4">
+          Your browser does not support embedded video.
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="trust-row">
+      <div class="t-item"><svg><use href="#ic-leaf"/></svg> 100% alkaline plant-based</div>
+      <div class="t-item"><svg><use href="#ic-shield"/></svg> 60-day money-back guarantee</div>
+      <div class="t-item"><svg><use href="#ic-users"/></svg> Free food guides included</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROBLEM / MECHANISM ===================== -->
+<section id="mechanism">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow center" style="justify-content:center;"><span class="dot"></span> How It Works</div>
+      <h2>Your Nerves Are Wiring. This Is About What's Building Up Around Them.</h2>
+      <p class="lede">Numbness, tingling, burning in your hands or feet, twitches and spasms you can't explain, pinched nerves that wake you up at 2 a.m. &mdash; a signal travels from your brain down the line to your hand, your foot, your face. Picture waste and acid buildup around that wiring. The signal slows down, cuts out. That's the tingling, the spasms, the numb patches. To address this, you do it in order.</p>
+    </div>
+
+    <div class="problem-grid">
+      <div class="diagram-panel" style="display:flex;align-items:center;justify-content:center;min-height:220px;">
+        <div class="flow-strip" style="margin-top:0;background:transparent;border:none;">
+          <span>Break Down the Buildup</span><span class="arrow">&rarr;</span>
+          <span>Flush It Out</span><span class="arrow">&rarr;</span>
+          <span>Replenish Nerve Cells</span>
+        </div>
+      </div>
+
+      <div class="mech-list">
+        <div class="mech-row">
+          <span class="icon-circle"><svg><use href="#ic-droplet"/></svg></span>
+          <div><h3>Step One: Break It Down</h3><p>Help the body break down the waste accumulation built up within the nervous system.</p></div>
+        </div>
+        <div class="mech-row">
+          <span class="icon-circle"><svg><use href="#ic-shield"/></svg></span>
+          <div><h3>Step Two: Flush It Out</h3><p>Flush the broken-down buildup out through the lymphatic system, the bowels, and the skin.</p></div>
+        </div>
+        <div class="mech-row">
+          <span class="icon-circle accent"><svg><use href="#ic-leaf"/></svg></span>
+          <div><h3>Step Three: Replenish</h3><p>Feed every part of the nerve, from the dendrite down the axon to the inner core, with the minerals nerves rely on &mdash; magnesium, potassium, and a little sodium.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY ALKALINE ===================== -->
+<section style="background:var(--cream);">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow center" style="justify-content:center;"><span class="dot"></span> Why Alkaline Plants</div>
+      <h2>100% Alkaline Plants, No Lipid Toxin Residue</h2>
+      <p class="lede">Nerves &amp; The Nervous System is made from 100% alkaline plants, which is why it's formulated the way it is &mdash; the goal is a formula that doesn't leave lipid toxin residue behind in the system while it's working to help clear the buildup around your nerves. I'm not promising a miracle. I'm saying the body can do a lot when it's not working through the sludge.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== INGREDIENTS / MECHANISM ===================== -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow center" style="justify-content:center;"><span class="dot"></span> Inside The Formula</div>
+      <h2>A 100% Alkaline Plant-Based Formula</h2>
+      <p class="lede">Nerves &amp; The Nervous System is built around one idea: feed the nerve cells &mdash; from the dendrite down the axon to the inner core &mdash; the minerals they rely on to function.</p>
+    </div>
+
+    <div class="ingredients-grid" style="grid-template-columns:repeat(3,1fr);">
+      <details class="ing-card">
+        <summary><span class="icon-circle accent"><svg><use href="#ic-leaf"/></svg></span> Magnesium</summary>
+        <div class="ing-body">
+          <p>A mineral nerves rely on as part of normal nerve-cell function.</p>
+          <span class="label">Role:</span> One of the three core minerals this formula is built around.
+        </div>
+      </details>
+      <details class="ing-card">
+        <summary><span class="icon-circle accent"><svg><use href="#ic-leaf"/></svg></span> Potassium</summary>
+        <div class="ing-body">
+          <p>Potassium helps drive the nerve signal itself, alongside sodium.</p>
+          <span class="label">Role:</span> Supports the signal traveling from brain to hand, foot, and face.
+        </div>
+      </details>
+      <details class="ing-card">
+        <summary><span class="icon-circle accent"><svg><use href="#ic-leaf"/></svg></span> Sodium (in small amounts)</summary>
+        <div class="ing-body">
+          <p>A small amount of sodium, alongside potassium, supports normal nerve signaling.</p>
+          <span class="label">Role:</span> Rounds out the mineral trio this formula is designed to deliver.
+        </div>
+      </details>
+    </div>
+
+    <div class="flow-strip">
+      <span>Break Down Buildup</span><span class="arrow">&rarr;</span>
+      <span>Flush It Out</span><span class="arrow">&rarr;</span>
+      <span>Replenish With Minerals</span><span class="arrow">&rarr;</span>
+      <span>Part of Your Overall Care Routine</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GUARANTEE ===================== -->
+<section class="guarantee" id="guarantee">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow center" style="justify-content:center;color:#b7bcc8;"><span class="dot"></span> Risk Reversal</div>
+      <h2>The 60-Day Money-Back Guarantee</h2>
+      <p class="lede">Try Nerves &amp; The Nervous System for 60 days. If you're not impressed with the results, send it back.</p>
+    </div>
+
+    <div class="g-parts">
+      <div class="g-part">
+        <div class="num">1</div>
+        <h3>Take It Daily</h3>
+        <p>Take Nerves &amp; The Nervous System daily as part of your routine, alongside the free food guides.</p>
+      </div>
+      <div class="g-part">
+        <div class="num">2</div>
+        <h3>Talk To Your Doctor</h3>
+        <p>Keep working with your doctor on any nerve condition. This is a supplement, not a replacement for medical care.</p>
+      </div>
+      <div class="g-part">
+        <div class="num">3</div>
+        <h3>The Refund</h3>
+        <p>Not impressed within 60 days? Send your bottles back for a refund.</p>
+      </div>
+    </div>
+
+    <div class="bonus-stack">
+      <h3>Included With Every Order</h3>
+      <ul>
+        <li><svg><use href="#ic-check"/></svg> Free food guides, so you know what to eat while you're taking it</li>
+        <li><svg><use href="#ic-check"/></svg> 60-day money-back guarantee</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow center" style="justify-content:center;"><span class="dot"></span> Questions</div>
+      <h2>Common Questions, Answered Honestly</h2>
+    </div>
+
+    <div class="faq-wrap">
+      <details class="faq-item">
+        <summary>What's actually in Nerves &amp; The Nervous System?</summary>
+        <div class="faq-body">A 100% alkaline plant-based formula built around feeding nerve cells the minerals they rely on &mdash; magnesium, potassium, and a little sodium &mdash; from the dendrite down the axon to the inner core.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How does the 3-step process work?</summary>
+        <div class="faq-body">In order: first, help the body break down waste accumulation within the nervous system. Second, flush it out through the lymphatic system, the bowels, and the skin. Third, replenish the nerve cells with the minerals they need.</div>
+      </details>
+      <details class="faq-item">
+        <summary>What's the guarantee?</summary>
+        <div class="faq-body">A 60-day money-back guarantee. If you're not impressed with the results, send it back. Every order also includes free food guides.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Is this safe to take alongside my current care?</summary>
+        <div class="faq-body">This is a dietary supplement, not a replacement for medical care. Numbness, tingling, burning, and spasms can have a range of underlying causes, so keep working with your doctor on any nerve condition while you use this.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== OFFER ===================== -->
+<section class="offer" id="offer">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow center" style="justify-content:center;"><span class="dot"></span> Get Started</div>
+      <h2>Get Nerves &amp; The Nervous System Today</h2>
+    </div>
+
+    <div class="offer-grid">
+      <div>
+        <p class="price-note">60-day money-back guarantee</p>
+        <ul class="checklist">
+          <li><svg><use href="#ic-check"/></svg> Nerves &amp; The Nervous System (100% alkaline plant formula)</li>
+          <li><svg><use href="#ic-check"/></svg> Free food guides included</li>
+          <li><svg><use href="#ic-check"/></svg> 60-Day Money-Back Guarantee</li>
+        </ul>
+        <a href="https://cw-botanics.com/products/nerves-the-nervous-system-herbal-capsules-repairs-the-nervous-system-copy?_pos=2&_psq=NERVES&_psid=db6bfe3dd&_ss=e" class="btn btn-primary">Get Nerves &amp; The Nervous System</a>
+        <p class="fine-note" style="margin-top:14px;">Individual results vary. Keep working with your doctor on any nerve condition.</p>
+      </div>
+
+      <div class="order-card" id="orderForm">
+        <h3 style="margin-bottom:6px;">Ready to clear the buildup?</h3>
+        <p style="color:var(--ink-soft);font-size:14px;margin-bottom:18px;">A 100% alkaline plant-based formula, backed by a 60-day money-back guarantee.</p>
+        <a href="https://cw-botanics.com/products/nerves-the-nervous-system-herbal-capsules-repairs-the-nervous-system-copy?_pos=2&_psq=NERVES&_psid=db6bfe3dd&_ss=e" class="btn btn-primary btn-block">Get Nerves &amp; The Nervous System</a>
+        <div class="trust-badges">
+          <span class="trust-badge">60-Day Guarantee</span>
+          <span class="trust-badge">SSL Secure Checkout</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="disclaimer">
+      <strong>Disclaimer:</strong> Nerves &amp; The Nervous System is a dietary supplement and is not intended to diagnose, treat, cure, or prevent any disease. Statements on this page have not been evaluated by the Food and Drug Administration. Individual results vary. Keep working with your doctor on any nerve condition.
+    </p>
+    <div class="foot-bottom">&copy; <span id="year"></span> Nerves &amp; The Nervous System. All rights reserved.</div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite">
+  <div class="t-avatar">?</div>
+  <div class="t-text"></div>
+  <div class="t-close" onclick="dismissToast()">&times;</div>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* Social proof toast: only fires with real, factual events you configure below.
+     Nothing here is fabricated; add your own real recent activity (e.g. from your
+     order system or review platform) before enabling. */
+  var realEvents = [
+    // { initials:'FW', text:'Frank W. left a public review of his experience.' },
+    // { initials:'SF', text:'Sue Lynn F. left a public review of her experience.' }
+  ];
+  var toastEl = document.getElementById('toast');
+  var idx = 0, timer = null;
+  function showNextToast(){
+    if(!realEvents.length) return;
+    var ev = realEvents[idx % realEvents.length];
+    idx++;
+    toastEl.querySelector('.t-avatar').textContent = ev.initials;
+    toastEl.querySelector('.t-text').textContent = ev.text;
+    toastEl.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toastEl.classList.remove('show'); }, 6000);
+  }
+  function dismissToast(){ toastEl.classList.remove('show'); }
+  if(realEvents.length){
+    setTimeout(showNextToast, 4000);
+    setInterval(showNextToast, 16000);
+  }
+</script>
+
+</body>
+</html>
